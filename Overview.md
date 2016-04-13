@@ -1,6 +1,6 @@
 # textFilter  
 
-![](https://github.com/jasonagilbertson/textFilter/blob/master/textFilter/Images/tf-window-image-1.png)		
+![](https://github.com/jasonagilbertson/textFilter/blob/master/TextFilter/Images/tf-window-image-1.png)		
 
 **Overview:**
 
