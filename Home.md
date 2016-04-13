@@ -1,4 +1,4 @@
-![](https://github.com/jasonagilbertson/textFilter/blob/master/textFilter/Images/ico.png)
+![](https://github.com/jasonagilbertson/textFilter/blob/master/TextFilter/Images/ico.png)
 
 **Welcome to the textFilter wiki!**  
 
